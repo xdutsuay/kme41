@@ -1,0 +1,10 @@
+{
+  "name": "Kaustubh Mani",
+  "url": "https://www.youtube.com/@KaustubhMani-e4i",
+  "audience_hypothesis": "Early-career developers who want practical data, AI and developer-tool demonstrations",
+  "languages": ["en", "hi"],
+  "formats": ["short"],
+  "timezone": "Asia/Kolkata",
+  "daily_target": 1,
+  "daily_max": 2
+}

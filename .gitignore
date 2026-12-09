@@ -1,0 +1,18 @@
+# Track only the workflow files listed here. Production data and any new
+# files are ignored by default.
+/*
+!/.gitignore
+!/AGENTS.md
+!/README.md
+!/requirements-video.txt
+!/shorts.py
+!/upload.py
+!/draft.py
+!/render_short.py
+!/short_visuals.py
+
+# Channel settings are operational. Idea queues and other channel data are local.
+!/channels/
+/channels/**
+!/channels/*/
+!/channels/*/channel.json
