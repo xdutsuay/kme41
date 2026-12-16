@@ -58,6 +58,8 @@ For a new Short, use the [pilot storyboard](jobs/kaustubh-mani/2026-12-09/sql-nu
 
 The [Chidori storyboard](jobs/kaustubh-mani/2026-12-10/chidori-task/storyboard.json) adds a two-destination `diagram` and a `project` card. A diagram beat can highlight one or both routes using a list of zero-based destination indices in `focus`. A project card loads its icon from the job's raw-media folder.
 
+For high-retention Shorts (`editorial_visuals.py`), set `"layout": "editorial"` (or use scene `"kind"` values `crimson_hook`, `tool_card`, `framed_art`, `compare_verdict`) to render 0–3s hook cards, top progress bars, and synced kinetic word-pill captions. `render_short.py` also defaults Hindi and English TTS to expressive speaker blends (`voice_blend`), supports OpenVoice v2 creator timbre adaptation (`openvoice_tau`) or gap-tightened creator recordings (`raw_audio` + beat `"clips"`), applies broadcast vocal EQ + `-16 LUFS` loudnorm, and supports `--preview <dir>` for fast layout checks before full MP4 encoding. See `.agents/skills/high-retention-shorts/SKILL.md` and `.agents/skills/creator-voice-audio/SKILL.md`.
+
 ### Tool research
 
 - **FFmpeg and FFprobe** handle encoding, loudness normalization, and stream verification. The export is a vertical 1080 × 1920 H.264 MP4 with AAC stereo, fast start, and burned-in captions. YouTube documents the upload encoding recommendations and accepts vertical Shorts up to three minutes. [FFmpeg filters](https://ffmpeg.org/ffmpeg-filters.html) · [FFprobe](https://ffmpeg.org/ffprobe.html) · [YouTube encoding](https://support.google.com/youtube/answer/1722171) · [Shorts upload requirements](https://support.google.com/youtube/answer/12779649)

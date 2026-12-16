@@ -10,6 +10,14 @@
 !/draft.py
 !/render_short.py
 !/short_visuals.py
+!/editorial_visuals.py
+
+# Workflow agent skills referenced by AGENTS.md and README.md.
+!/.agents/
+/.agents/**
+!/.agents/skills/
+!/.agents/skills/*/
+!/.agents/skills/*/SKILL.md
 
 # Channel settings are operational. Idea queues and other channel data are local.
 !/channels/

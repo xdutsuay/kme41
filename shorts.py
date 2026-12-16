@@ -52,9 +52,10 @@ Background to check: {idea['source']}
 ## Writer or AI handoff
 
 Write a spoken script in {idea['language']}. Aim for {script_length}.
-Open with the question or result, show the real inputs and outputs, and close
-with one takeaway. Mark any observation the creator still needs to confirm.
-Replace this paragraph with the reviewed script and shot list.
+- **0–3s Hook:** Open on a sharp contrarian question, failure claim, or 3D stat (`crimson_hook`)—zero filler greetings.
+- **Visual Rhythm (4–9s per scene):** Plan pattern interrupts (`tool_card`, `framed_art` SVG/PNG diagrams, or `compare_verdict`) with a persistent top progress bar and kinetic word-pill captions.
+- **Audio Pacing:** Write natural spoken phrasing in `"spoken"` (phonetic Devanagari for Hindi tech terms when using TTS) and keep concise screen text in `"caption"`. Target `< 0.25s` inter-beat gaps.
+- Replace this block with the reviewed script, shot list, and creator recording notes.
 
 ## Editor handoff
 
